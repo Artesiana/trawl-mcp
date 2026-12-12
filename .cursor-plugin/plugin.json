@@ -1,0 +1,23 @@
+{
+  "name": "trawl-mcp",
+  "version": "1.0.0",
+  "description": "Claude can't open LinkedIn, Reddit or Google Maps links. Trawl is a hosted, read-only MCP server that reads public pages on 7 platforms for your AI agent. No social logins.",
+  "author": {
+    "name": "Artesiana GmbH, Mainz, Germany",
+    "email": "support@trawlmcp.com",
+    "url": "https://trawlmcp.com"
+  },
+  "homepage": "https://trawlmcp.com",
+  "repository": "https://github.com/Artesiana/trawl-mcp",
+  "license": "MIT",
+  "displayName": "Trawl MCP",
+  "keywords": [
+    "mcp",
+    "linkedin",
+    "reddit",
+    "youtube",
+    "google-maps"
+  ],
+  "logo": "logo.svg",
+  "mcpServers": "./.mcp.json"
+}

@@ -27,6 +27,8 @@ If you already use [Trawl skills](https://github.com/Artesiana/trawl-skills), it
 
 ### Cursor
 
+Use either the Cursor plugin in this repository or the manual entry below.
+
 Merge this into `~/.cursor/mcp.json` and sign in from MCP settings.
 
 ```json
