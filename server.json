@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trawlmcp/trawl",
+  "description": "Read public posts, profiles, comments, transcripts and reviews across seven platforms.",
+  "title": "Trawl",
+  "version": "1.0.0",
+  "websiteUrl": "https://trawlmcp.com",
+  "icons": [
+    {
+      "src": "https://trawlmcp.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://trawlmcp.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.trawlmcp.com"
+    }
+  ]
+}

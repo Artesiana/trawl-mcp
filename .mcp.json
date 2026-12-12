@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trawl": {
+      "type": "http",
+      "url": "https://mcp.trawlmcp.com"
+    }
+  }
+}
