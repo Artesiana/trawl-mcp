@@ -1,13 +1,12 @@
 {
   "name": "trawl-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Ask your agent about Reddit threads, LinkedIn posts, YouTube videos and Google Maps reviews. Trawl reads the public page and returns the text with links. Also X, Instagram and TikTok. No social logins, and it can't post.",
   "author": {
     "name": "Artesiana GmbH, Mainz, Germany",
-    "email": "support@trawlmcp.com",
-    "url": "https://trawlmcp.com"
+    "email": "support@trawlmcp.com"
   },
-  "homepage": "https://trawlmcp.com",
+  "homepage": "https://trawlmcp.com/?utm_source=cursor&utm_medium=directory&utm_campaign=directory",
   "repository": "https://github.com/Artesiana/trawl-mcp",
   "license": "MIT",
   "displayName": "Trawl MCP",

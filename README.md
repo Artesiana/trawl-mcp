@@ -97,12 +97,12 @@ HEADER
 - Balance and limits: `account`
 - A note to the Trawl team, after asking you: `send_feedback`
 
-[Docs](https://trawlmcp.com/docs) · [OpenAPI](https://mcp.trawlmcp.com/openapi.json) · [Pricing](https://trawlmcp.com/pricing) · [Benchmark](https://trawlmcp.com/benchmark) · [Status](https://trawlmcp.com/status) · [Privacy](https://trawlmcp.com/privacy)
+[Docs](https://trawlmcp.com/docs?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [OpenAPI](https://mcp.trawlmcp.com/openapi.json) · [Pricing](https://trawlmcp.com/pricing?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [Benchmark](https://trawlmcp.com/benchmark?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [Status](https://trawlmcp.com/status?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [Privacy](https://trawlmcp.com/privacy?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp)
 
 ## About this repository
 
-[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.trawlmcp%2Ftrawl/versions/1.0.0) · `com.trawlmcp/trawl` (v1.0.0)
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.trawlmcp%2Ftrawl/versions/latest) · `com.trawlmcp/trawl` (v1.0.1)
 
 The [MIT license](LICENSE) covers the wrapper, documentation and manifests in this repository. The hosted service is separate.
 
-[Trawl MCP](https://trawlmcp.com) · Artesiana GmbH, Mainz, Germany · [Support and security reports](mailto:support@trawlmcp.com)
+[Trawl MCP](https://trawlmcp.com/?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · Artesiana GmbH, Mainz, Germany · [Support and security reports](mailto:support@trawlmcp.com)

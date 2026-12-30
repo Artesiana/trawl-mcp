@@ -3,8 +3,9 @@
   "name": "com.trawlmcp/trawl",
   "description": "Read public posts, profiles, comments, transcripts and reviews across seven platforms.",
   "title": "Trawl",
-  "version": "1.0.0",
-  "websiteUrl": "https://trawlmcp.com",
+  "version": "1.0.1",
+  "websiteUrl": "https://trawlmcp.com/?utm_source=registry.modelcontextprotocol.io&utm_medium=directory&utm_campaign=directory",
+  "repository": { "url": "https://github.com/Artesiana/trawl-mcp", "source": "github" },
   "icons": [
     {
       "src": "https://trawlmcp.com/icon-512.png",
