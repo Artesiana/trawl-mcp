@@ -2,14 +2,14 @@
 
 **Claude can't open that link. Trawl can.**
 
-Claude can't open LinkedIn, Reddit or Google Maps links. One URL fixes that. Trawl is a hosted MCP server that reads public pages on LinkedIn, X, Instagram, Reddit, YouTube, TikTok and Google Maps. Your agent gets 9 read-only tools: read a Reddit thread with its comments, pull Google Maps reviews, list a company's open LinkedIn jobs, fetch a YouTube transcript. You never hand over social logins or cookies, and Trawl can't post. Free plan: 1,000 credits a month for eligible accounts, no card.
+Claude often can't open a Reddit thread, a LinkedIn post or a page of Google reviews. Trawl is a hosted MCP server that reads the public page and gives your agent the text with links. It covers Reddit, LinkedIn, YouTube, X, Instagram, TikTok and Google Maps. It never asks for your social logins, and it can't post. Free plan: 1,000 credits a month for eligible accounts, no card. Paid plans start at $9 a month.
 
 ## Connect
 
 Use one setup method. The Streamable HTTP URL is `https://mcp.trawlmcp.com`.
 Sign in to Trawl when prompted. Ask your agent to run `account` to check the connection for free.
 
-[Setup guide](https://trawlmcp.com/setup) · [Instructions for agents](https://trawlmcp.com/setup.md)
+[Setup guide](https://trawlmcp.com/setup?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp)
 
 ### Claude app
 
@@ -67,7 +67,11 @@ devin mcp login trawl
 gemini mcp add --transport http -s user trawl https://mcp.trawlmcp.com
 ```
 
-Start Gemini CLI and run `/mcp auth trawl`.
+Start Gemini CLI and run `/mcp auth trawl`. Or install this repository as an extension:
+
+```sh
+gemini extensions install https://github.com/Artesiana/trawl-mcp
+```
 
 ### Cline CLI
 
@@ -87,10 +91,11 @@ HEADER
 
 ## Tools
 
-- Profiles and posts — `read_profile`, `list_posts`, `read_post`, `search_posts`
-- YouTube transcripts and LinkedIn jobs — `read_transcript`, `search_jobs`
-- Google Maps — `read_reviews`, `search_places`
-- Balance and limits — `account`
+- Profiles and posts: `read_profile`, `list_posts`, `read_post`, `search_posts`
+- YouTube transcripts and LinkedIn jobs: `read_transcript`, `search_jobs`
+- Google Maps: `read_reviews`, `search_places`
+- Balance and limits: `account`
+- A note to the Trawl team, after asking you: `send_feedback`
 
 [Docs](https://trawlmcp.com/docs) · [OpenAPI](https://mcp.trawlmcp.com/openapi.json) · [Pricing](https://trawlmcp.com/pricing) · [Benchmark](https://trawlmcp.com/benchmark) · [Status](https://trawlmcp.com/status) · [Privacy](https://trawlmcp.com/privacy)
 
