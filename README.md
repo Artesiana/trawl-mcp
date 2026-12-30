@@ -1,7 +1,5 @@
 # Trawl MCP
 
-**Claude can't open that link. Trawl can.**
-
 Claude often can't open a Reddit thread, a LinkedIn post or a page of Google reviews. Trawl is a hosted MCP server that reads the public page and gives your agent the text with links. It covers Reddit, LinkedIn, YouTube, X, Instagram, TikTok and Google Maps. It never asks for your social logins, and it can't post. Free plan: 1,000 credits a month for eligible accounts, no card. Paid plans start at $9 a month.
 
 ## Connect
