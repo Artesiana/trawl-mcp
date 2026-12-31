@@ -1,6 +1,6 @@
 {
   "name": "trawl",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Read Reddit threads, LinkedIn posts, YouTube transcripts and Google Maps reviews from Gemini CLI. Also X, Instagram and TikTok. Public pages only; Trawl can't post.",
   "mcpServers": {
     "trawl": { "type": "http", "url": "https://mcp.trawlmcp.com" }
