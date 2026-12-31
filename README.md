@@ -83,6 +83,16 @@ gemini extensions install https://github.com/Artesiana/trawl-mcp
 cline mcp add --transport streamable-http trawl https://mcp.trawlmcp.com --yes
 ```
 
+### Replit
+
+[Add Trawl to Replit](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IlRyYXdsIiwiYmFzZVVybCI6Imh0dHBzOi8vbWNwLnRyYXdsbWNwLmNvbS8ifQ==), then sign in.
+
+### Hermes Agent
+
+```sh
+hermes mcp add trawl --url https://mcp.trawlmcp.com --auth oauth
+```
+
 ### REST API
 
 With your API key in the `TRAWL_API_KEY` environment variable, check your account.
@@ -100,6 +110,7 @@ HEADER
 - Google Maps: `read_reviews`, `search_places`
 - Balance and limits: `account`
 - A note to the Trawl team, after asking you: `send_feedback`
+- A private page with findings you want to share, which you publish yourself: `share_result`
 
 [Docs](https://trawlmcp.com/docs?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [OpenAPI](https://mcp.trawlmcp.com/openapi.json) · [Pricing](https://trawlmcp.com/pricing?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [Benchmark](https://trawlmcp.com/benchmark?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [Status](https://trawlmcp.com/status?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp) · [Privacy](https://trawlmcp.com/privacy?utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp)
 

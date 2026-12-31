@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "trawl",
+  "version": "1.0.0",
+  "description": "Reads public Reddit, LinkedIn, X, YouTube, Instagram, TikTok and Google Maps pages through Trawl's hosted MCP server. Read only on every platform.",
+  "author": {
+    "name": "Trawl",
+    "url": "https://trawlmcp.com"
+  },
+  "homepage": "https://trawlmcp.com/docs",
+  "repository": "https://github.com/Artesiana/trawl-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "reddit",
+    "linkedin",
+    "x",
+    "youtube",
+    "instagram",
+    "tiktok",
+    "google-maps"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "trawl": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
