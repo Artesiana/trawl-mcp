@@ -11,7 +11,9 @@ Sign in to Trawl when prompted. Ask your agent to run `account` to check the con
 
 ### Claude app
 
-Open Customize → Connectors → Add custom connector. Enter **Trawl MCP** and
+[Add Trawl to Claude](https://trawlmcp.com/sign-up?return=app&app=claude-app&utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp): sign in to Trawl, then Claude opens with the name and address filled in.
+
+By hand: open Customize → Connectors → Add custom connector. Enter **Trawl MCP** and
 `https://mcp.trawlmcp.com`. Choose **Sign in now**, then enable Trawl in your chat.
 
 ### Claude Code
@@ -25,7 +27,9 @@ If you already use [Trawl skills](https://github.com/Artesiana/trawl-skills), it
 
 ### Cursor
 
-Use either the Cursor plugin in this repository or the manual entry below.
+[Add Trawl to Cursor](https://trawlmcp.com/sign-up?return=app&app=cursor&utm_source=github&utm_medium=directory&utm_campaign=trawl-mcp): sign in to Trawl, then Cursor asks to install the server.
+
+Or use the Cursor plugin in this repository, or the manual entry below.
 
 Merge this into `~/.cursor/mcp.json` and sign in from MCP settings.
 
@@ -47,7 +51,9 @@ On the web, choose Plugins → + → Add custom MCP server. Enter **Trawl MCP** 
 
 ### VS Code
 
-Run **MCP: Add Server** from the Command Palette, select **HTTP**, paste
+[Add Trawl to VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522trawl%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.trawlmcp.com%252F%2522%257D), then click **Install**.
+
+By hand: run **MCP: Add Server** from the Command Palette, select **HTTP**, paste
 `https://mcp.trawlmcp.com` and name the server `trawl`.
 
 ### Windsurf
